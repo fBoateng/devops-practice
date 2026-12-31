@@ -6,3 +6,4 @@ My hands-on notes while learning DevOps.
 - Linux commands and file permissions
 - Git commits, branches and merging
 - Pushing to GitHub with SSH
+- Editing directly on GitHub
